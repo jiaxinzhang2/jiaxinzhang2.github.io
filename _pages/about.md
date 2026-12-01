@@ -22,6 +22,7 @@ Education
 Research
 ======
 * Deep Learning Theory
+* Autonomous Research
 * AI for Mathematics
   * [MathDB: A Dynamic Evaluation Platform for Frontier AI in Research Mathematics at Scale](https://drive.google.com/file/d/14-7hHNhEmbrNTufa9LN2V--QmoMXGvCI/view?usp=sharing), Shaowu Zhang\*, **Jiaxin Zhang**\*, Warren Zhou\*, Alexander Du\*, Robert George, Haosen Wu, Tony Yue Yu, 2026
     
