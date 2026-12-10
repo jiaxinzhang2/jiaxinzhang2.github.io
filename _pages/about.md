@@ -26,7 +26,7 @@ Research
 * Evaluation and Benchmarks
   * [MathDB: A Dynamic Evaluation Platform for Frontier AI in Research Mathematics at Scale](https://drive.google.com/file/d/14-7hHNhEmbrNTufa9LN2V--QmoMXGvCI/view?usp=sharing), Shaowu Zhang\*, **Jiaxin Zhang**\*, Warren Zhou\*, Alexander Du\*, Robert George, Haosen Wu, Tony Yue Yu, 2026
     
-    [MathDB Database](https://mathdb.com/) is developed by researchers in Caltech math department and currently supported by [Meta AI](https://research.meta.ai/blog/supporting-medical-scientific-research). My contributions include building the formal verification and evaluation infrastructure and developing the Lean database.
+    [MathDB Database](https://mathdb.com/) is developed by researchers in Caltech math department and currently supported by [Meta AI](https://research.meta.ai/blog/supporting-medical-scientific-research). MathDB is developed by researchers in Caltech’s Department of Mathematics and is currently supported by Meta AI. As an early contributor, I built the initial Lean database and developed the formal verification and evaluation infrastructure.
   * [GAUSS: Benchmarking Structured Mathematical Skills for Large Language Models](https://gaussmath.ai/), Yue Zhang\*, **Jiaxin Zhang**\*, Qiuyu Ren, Tahsin Saffat, Xiaoxuan Liu, Zitong Yang, Banghua Zhu, Yi Ma, 2025.
 
 * Probability Theory and Dynamical Systems
