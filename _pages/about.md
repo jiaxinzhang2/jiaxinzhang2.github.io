@@ -6,7 +6,7 @@ redirect_from:
   - /about/
   - /about.html
 ---
-My current research interests span **machine learning** and **statistics**, from theory to applications, including , **LLM reasoning**, **post-training**, **evaluation**, **autonomous research** and **deep learning theory**
+My current research interests span **machine learning** and **statistics**, from theory to applications, including **LLM reasoning**, **post-training**, **evaluation**, **autonomous research** and **deep learning theory**
 
 During my doctoral studies under the supervision of professor [Nikolai Makarov](https://en.wikipedia.org/wiki/Nikolai_Georgievich_Makarov), I worked on **probability theory** and **statistical physics**, focusing on multiple Schramm–Loewner evolution (SLE) systems and their correspondence with conformal field theory (CFT).
 
