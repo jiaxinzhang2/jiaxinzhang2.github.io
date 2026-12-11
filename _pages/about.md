@@ -35,8 +35,8 @@ Research
   * [Multiple chordal SLE($\kappa$) and quantum Calegero-Moser system](https://arxiv.org/abs/2505.16093),  **Jiaxin Zhang**, 2025.
   * [Multiple radial SLE(0) and classical Calegero-Sutherland system](https://arxiv.org/abs/2410.21544), **Jiaxin Zhang**, 2024.
   * [Multiple radial SLE($\kappa$) and quantum Calegero-Sutherland system](https://arxiv.org/abs/2505.14762), **Jiaxin Zhang**, 2024.
-  * [Irregular traces of multiple SLE(0) systems with multiple marked points](https://arxiv.org/abs/2506.07513), supplementary note, Jiaxin Zhang, 2025.
-  * [Asymptotic of Coulomb gas integrals, Temperley-Lieb type algebras and pure partition functions](https://arxiv.org/abs/2506.01306), supplementary note, Jiaxin Zhang, 2025.
+  * [Irregular traces of multiple SLE(0) systems with multiple marked points](https://arxiv.org/abs/2506.07513), supplementary note, **Jiaxin Zhang**, 2025.
+  * [Asymptotic of Coulomb gas integrals, Temperley-Lieb type algebras and pure partition functions](https://arxiv.org/abs/2506.01306), supplementary note, **Jiaxin Zhang**, 2025.
 
 
 Notes, Reports and Slides
