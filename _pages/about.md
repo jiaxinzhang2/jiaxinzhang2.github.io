@@ -8,7 +8,7 @@ redirect_from:
 ---
 My current research interests span **machine learning** and **statistics**, from theory to applications, including  **deep learning theory**, **LLM post-training**, **evaluation**, **autonomous research**.
 
-During my doctoral studies under the supervision of professor [Nikolai Makarov](https://en.wikipedia.org/wiki/Nikolai_Georgievich_Makarov), I worked on **probability theory** and **statistical physics**, focusing on multiple Schramm–Loewner evolution (SLE) systems and their correspondence with conformal field theory (CFT).
+During my doctoral studies under the supervision of professor [Nikolai Makarov](https://en.wikipedia.org/wiki/Nikolai_Georgievich_Makarov), I worked on **probability theory** and **statistical physics**, focusing on stochastic properties and deterministic limits of multiple Schramm–Loewner evolution (SLE) systems.
 
 At the beginning of my Ph.D., I also worked with professor [Rupert Frank](https://scholar.google.com/citations?user=shUpPi8AAAAJ&hl=en) on **analysis** and **optimization**, studying energy minimization problems for interacting particle systems with nonlinear diffusion and Coulomb-type interactions.
 
